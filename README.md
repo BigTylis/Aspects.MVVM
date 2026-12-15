@@ -4,4 +4,8 @@
 
 ...but no DependencyProperty implementations or WPF ties. Use it anywhere!
 
+Note: The old namespace, Metalama.Patterns.Wpf, is still used here despite the modifications.
+
+
+
 This code was forked from https://github.com/metalama/Metalama
